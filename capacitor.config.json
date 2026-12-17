@@ -1,0 +1,9 @@
+{
+  "appId": "com.paolo.ironworkout",
+  "appName": "Paolo Iron Workout",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#08080a"
+  }
+}
